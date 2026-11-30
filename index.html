@@ -69,78 +69,111 @@
           
             <section id="projects">
                 <h2>My Projects</h2>
+
+                <div class="project-filters" role="group" aria-label="Filter projects by category">
+                    <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects (4)</button>
+                    <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full-Stack &amp; Cloud (3)</button>
+                    <button type="button" class="filter-btn" data-filter="frontend" aria-pressed="false">Front-End &amp; UI (1)</button>
+                </div>
+                <p id="projects-filter-status" class="sr-only" aria-live="polite"></p>
+
                 <div class="grid">
-                    <div class="card">
-                        <img src="assets/images/landing-page.webp" alt="Responsive Landing Page preview" loading="lazy" decoding="async" width="600" height="400">
-                        <h3>Landing Page</h3>
-                        <p>A mobile-first responsive landing page built with semantic HTML5, CSS Grid/Flexbox, and accessible navigation.</p>
-                        <div class="card-links">
-                            <a href="https://evancru-studio-landing.netlify.app/" class="card-link" target="_blank" rel="noopener noreferrer">Live Demo</a>
-                            <a href="https://github.com/cuduco19/landing" class="card-link secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <img src="assets/images/calculator.webp" alt="Calculator app preview" loading="lazy" decoding="async" width="600" height="400">
-                        <h3>Calculator</h3>
-                        <p>A frosted-glass calculator built with CSS Grid and Vanilla JavaScript, featuring keyboard shortcuts and divide-by-zero handling.</p>
-                        <div class="card-links">
-                            <a href="https://evancru-calculator.netlify.app/" class="card-link" target="_blank" rel="noopener noreferrer">Live Demo</a>
-                            <a href="https://github.com/cuduco19/calculator" class="card-link secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <img src="assets/images/todo-list.webp" alt="To-Do List App preview" loading="lazy" decoding="async" width="600" height="400">
-                        <h3>To-Do List App</h3>
-                        <p>A persistent task manager using Vanilla JavaScript, LocalStorage, and ARIA live regions for live filtering and reordering.</p>
+                    <article class="card" data-category="fullstack">
+                        <img src="assets/images/todo-list.webp" alt="Multi-User Full-Stack To-Do List preview" loading="lazy" decoding="async" width="600" height="400">
+                        <h3>Multi-User Full-Stack To-Do List</h3>
+                        <p>JWT-authenticated task manager powered by ASP.NET Core 9, Neon PostgreSQL, BCrypt password hashing, keyed DOM reconciliation, and xUnit multi-user isolation tests.</p>
+                        <ul class="project-tags">
+                            <li>C# / .NET 9</li>
+                            <li>PostgreSQL</li>
+                            <li>JWT + BCrypt</li>
+                            <li>Scalar OpenAPI</li>
+                        </ul>
                         <div class="card-links">
                             <a href="https://evancru-todo-list.netlify.app" class="card-link" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                            <a href="https://onrender.com" class="card-link secondary" target="_blank" rel="noopener noreferrer">Scalar API</a>
                             <a href="https://github.com/cuduco19/todo" class="card-link secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
                         </div>
-                    </div>
-                    <div class="card">
-                        <img src="assets/images/quote-generator.webp" alt="Random Quote Generator preview" loading="lazy" decoding="async" width="600" height="400">
-                        <h3>Random Quote Generator</h3>
-                        <p>An async JavaScript quote app using Fetch API with offline fallback, one-click clipboard copy, and a quote history log.</p>     
+                    </article>
+
+                    <article class="card" data-category="fullstack">
+                        <img src="assets/images/quote-generator.webp" alt="Full-Stack Random Quote Generator preview" loading="lazy" decoding="async" width="600" height="400">
+                        <h3>Full-Stack Random Quote Generator</h3>
+                        <p>Quote platform backed by an ASP.NET Core 9 Web API, normalized 3-table PostgreSQL schema, Swagger UI, IP rate limiting, exponential backoff retries, and xUnit + Jest tests.</p>
+                        <ul class="project-tags">
+                            <li>C# / .NET 9</li>
+                            <li>PostgreSQL</li>
+                            <li>Swagger UI</li>
+                            <li>xUnit &amp; Jest</li>
+                        </ul>
                         <div class="card-links">
                             <a href="https://evancru-random-quote-generator.netlify.app" class="card-link" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                            <a href="https://onrender.com" class="card-link secondary" target="_blank" rel="noopener noreferrer">Swagger API</a>
                             <a href="https://github.com/cuduco19/random-quote-generator" class="card-link secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
                         </div>
-                    </div>
-                    <div class="card">
-                        <img src="assets/images/weather-app.webp" alt="Weather App preview" loading="lazy" decoding="async" width="600" height="400">
-                        <h3>Weather App</h3>
-                        <p>A real-time weather dashboard built with JavaScript Fetch API and async/await to display live conditions and forecasts.</p>
+                    </article>
+
+                    <article class="card" data-category="fullstack">
+                        <img src="assets/images/weather-app.webp" alt="Serverless Weather Forecast App preview" loading="lazy" decoding="async" width="600" height="400">
+                        <h3>Serverless Weather Forecast App</h3>
+                        <p>Real-time weather dashboard routed through a Netlify Serverless Edge Proxy with 10-minute TTL caching, spoof-resistant IP rate limiting, GPS detection, and node:test CI.</p>
+                        <ul class="project-tags">
+                            <li>Netlify Functions</li>
+                            <li>TTL Cache &amp; Rate Limit</li>
+                            <li>ES6+ Modules</li>
+                            <li>node:test</li>
+                        </ul>
                         <div class="card-links">
                             <a href="https://evancru-weather-app.netlify.app/" class="card-link" target="_blank" rel="noopener noreferrer">Live Demo</a>
                             <a href="https://github.com/cuduco19/weather-app" class="card-link secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
                         </div>
-                    </div>
+                    </article>
+
+                    <article class="card" data-category="frontend">
+                        <img src="assets/images/landing-page.webp" alt="EvanCru Studio SaaS Landing Page preview" loading="lazy" decoding="async" width="600" height="400">
+                        <h3>EvanCru Studio SaaS Landing Page</h3>
+                        <p>Interactive SaaS product landing page featuring ARIA workflow tabs, one-click CLI scaffold copy, Monthly/Annual pricing toggle, validated waitlist signup, and Jest CI.</p>
+                        <ul class="project-tags">
+                            <li>Semantic HTML5</li>
+                            <li>WCAG AA</li>
+                            <li>ES6 + esbuild</li>
+                            <li>Jest CI</li>
+                        </ul>
+                        <div class="card-links">
+                            <a href="https://evancru-studio-landing.netlify.app/" class="card-link" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                            <a href="https://github.com/cuduco19/landing" class="card-link secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </article>
                 </div>
             </section>
 
             <section id="skills">
                 <h2>My Skills</h2>
-                 <div class="skills-group">
-                    <h3>Back-End &amp; Data</h3>
+                <div class="skills-group">
+                    <h3>Back-End &amp; Data Engineering</h3>
                     <ul class="skills-list">
+                        <li>C# / ASP.NET Core 9</li>
+                        <li>PostgreSQL &amp; EF Core</li>
+                        <li>JWT &amp; API Security</li>
+                        <li>REST &amp; OpenAPI / Scalar / Swagger</li>
                         <li>ETL Pipelines</li>
                         <li>Data Engineering</li>
-                        <li>REST APIs</li>
-                        <li>SQL &amp; Databases</li>
                     </ul>
 
                     <h3>Front-End &amp; Web</h3>
                     <ul class="skills-list">
                         <li>Semantic HTML5</li>
-                        <li>Modern CSS3</li>
+                        <li>Modern CSS3 &amp; Grid</li>
                         <li>JavaScript (ES6+)</li>
+                        <li>WCAG AA Accessibility</li>
                         <li>Responsive Design</li>
                     </ul>
 
-                    <h3>Architecture &amp; Tools</h3>
+                    <h3>Testing, DevOps &amp; Architecture</h3>
                     <ul class="skills-list">
                         <li>System Design</li>
                         <li>Performance Optimization</li>
+                        <li>xUnit &amp; Jest Testing</li>
+                        <li>Docker &amp; GitHub Actions CI/CD</li>
                         <li>Git &amp; Version Control</li>
                     </ul>
                 </div>
