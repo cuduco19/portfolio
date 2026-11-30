@@ -246,3 +246,67 @@
 #form-status.visible {
     opacity: 1;
 }
+
+/* ==========================================================================
+   Project Filter Bar & Tech Stack Badges
+   ========================================================================== */
+.project-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 1rem 0 1.5rem;
+}
+
+.filter-btn {
+    padding: 0.45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-h2);
+    background: var(--bg-card);
+    color: var(--text-main);
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.filter-btn:hover,
+.filter-btn:focus-visible {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.filter-btn.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--btn-text);
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    list-style: none;
+    padding: 0.75rem 1.25rem 0;
+    margin: 0;
+}
+
+.project-tags li {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+    background: var(--bg-body);
+    color: var(--text-muted);
+    border: 1px solid var(--border-h2);
+    margin: 0;
+}
+
+.card-links {
+    flex-wrap: wrap;
+}
+
+.card[hidden] {
+    display: none;
+}

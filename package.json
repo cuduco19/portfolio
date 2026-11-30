@@ -1,14 +1,22 @@
 {
-  "name": "bio-site",
+  "name": "portfolio",
   "version": "1.0.0",
   "description": "",
+  "type": "module",
   "scripts": {
-    "build": "esbuild styles/main.css --bundle --minify --external:*.webp --outfile=dist/styles/main.min.css && esbuild scripts/main.js --bundle --minify --outfile=dist/scripts/main.min.js"
+    "build": "esbuild styles/main.css --bundle --minify --external:*.webp --outfile=dist/styles/main.min.css && esbuild scripts/main.js --bundle --minify --outfile=dist/scripts/main.min.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "transform": {}
   },
   "keywords": [],
   "author": "Eliot Cuduco",
   "license": "ISC",
   "devDependencies": {
-    "esbuild": "^0.28.2"
+    "esbuild": "^0.28.2",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2"
   }
 }
